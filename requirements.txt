@@ -1,0 +1,21 @@
+# ParkWise Auckland - Python Requirements
+# Course Project: MSE806: Intelligent Transportation Systems
+# Install using: pip install -r requirements.txt
+
+# Web App Framework
+Flask==3.0.3
+Werkzeug==3.0.3
+
+# Data Science & Machine Learning
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.2.0
+
+# Computer Vision & Deep Learning (YOLOv8)
+opencv-python>=4.7.0
+ultralytics>=8.1.0
+pillow>=10.0.0
+
+# Visual Charts (Optional for report figure compilation)
+matplotlib>=3.7.0
+seaborn>=0.12.0
