@@ -158,7 +158,10 @@ Provide a structured JSON advice response. Analyze the congestion level (High/Mo
       res.json(result);
     } catch (error: any) {
       console.error("Gemini advisor error:", error);
-      res.status(500).json({ error: error.message || "Failed to generate ITS recommendations" });
+      res.status(500).json({
+        error: error.message || "Failed to generate ITS recommendations",
+        isFallback: true
+      });
     }
   });
 

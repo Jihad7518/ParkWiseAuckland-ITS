@@ -8,6 +8,7 @@ export interface ParkingZone {
   multiplier: number;
   location: string;
   description: string;
+  cctvImageUrl: string;
 }
 
 export const AUCKLAND_ZONES: ParkingZone[] = [
@@ -17,7 +18,8 @@ export const AUCKLAND_ZONES: ParkingZone[] = [
     baseOccupancy: 0.92,
     multiplier: 1.15,
     location: "Lower Albert Street, Auckland CBD",
-    description: "Critical multimodal transit station linking trains, buses, and ferries. Features high commuter turnover and rapid peak spikes."
+    description: "Critical multimodal transit station linking trains, buses, and ferries. Features high commuter turnover and rapid peak spikes.",
+    cctvImageUrl: "https://images.unsplash.com/photo-1549490349-8643362247b5?auto=format&fit=crop&w=800&q=80"
   },
   {
     name: "Queen Street Zone",
@@ -25,7 +27,8 @@ export const AUCKLAND_ZONES: ParkingZone[] = [
     baseOccupancy: 0.76,
     multiplier: 1.0,
     location: "Queen St / Shortland St, Auckland CBD",
-    description: "Core retail and commercial spine. Subject to commercial vehicle double-parking and moderate pedestrian-obstructed views."
+    description: "Core retail and commercial spine. Subject to commercial vehicle double-parking and moderate pedestrian-obstructed views.",
+    cctvImageUrl: "https://images.unsplash.com/photo-1514565131-fce0801e5785?auto=format&fit=crop&w=800&q=80"
   },
   {
     name: "Wynyard Quarter",
@@ -33,7 +36,8 @@ export const AUCKLAND_ZONES: ParkingZone[] = [
     baseOccupancy: 0.45,
     multiplier: 0.8,
     location: "Halsey Street, Auckland Waterfront",
-    description: "Modern waterfront commercial, leisure, and residential hub. Features wider bays, modern off-street garages, and optimal flow."
+    description: "Modern waterfront commercial, leisure, and residential hub. Features wider bays, modern off-street garages, and optimal flow.",
+    cctvImageUrl: "https://images.unsplash.com/photo-1506521788723-8681148af7bf?auto=format&fit=crop&w=800&q=80"
   },
   {
     name: "Karangahape Road (K-Road)",
@@ -41,7 +45,8 @@ export const AUCKLAND_ZONES: ParkingZone[] = [
     baseOccupancy: 0.84,
     multiplier: 1.05,
     location: "K-Road / Pitt Street, Auckland City",
-    description: "Vibrant dining, nightlife, and cultural corridor. Narrow streets, high evening-peak parking pressure, and tight roadside cells."
+    description: "Vibrant dining, nightlife, and cultural corridor. Narrow streets, high evening-peak parking pressure, and tight roadside cells.",
+    cctvImageUrl: "https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=80"
   },
   {
     name: "Auckland Viaduct",
@@ -49,7 +54,8 @@ export const AUCKLAND_ZONES: ParkingZone[] = [
     baseOccupancy: 0.62,
     multiplier: 0.95,
     location: "Customs Street West, Auckland CBD",
-    description: "Popular entertainment precinct. Subject to high weekend recreational peaks and evening dining congestion surges."
+    description: "Popular entertainment precinct. Subject to high weekend recreational peaks and evening dining congestion surges.",
+    cctvImageUrl: "https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=800&q=80"
   }
 ];
 

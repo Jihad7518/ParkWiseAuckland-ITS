@@ -104,7 +104,7 @@ export default function App() {
       });
 
       const data = await response.json();
-      if (data.isFallback || response.status === 503) {
+      if (!response.ok || data.isFallback || response.status === 503 || data.error) {
         // Fallback to rule-based expert values if key missing, with alert
         setApiFallbackAlert(true);
         generateFallbackAdvice();
@@ -484,7 +484,10 @@ export default function App() {
                   <div className="flex-1 bg-slate-900 border border-slate-800 rounded-lg overflow-hidden aspect-video relative flex items-center justify-center select-none group">
                     
                     {/* Simulated parking bays and detected box overlays */}
-                    <div className="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1590674899484-d5640e854abe?auto=format&fit=crop&w=800&q=80')] bg-cover bg-center opacity-40 mix-blend-luminosity"></div>
+                    <div 
+                      style={{ backgroundImage: `url(${selectedZone.cctvImageUrl})` }} 
+                      className="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-luminosity"
+                    ></div>
                     
                     {/* Grid Overlay */}
                     <div className="absolute inset-0 bg-slate-900/40 backdrop-blur-[1px]"></div>
