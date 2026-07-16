@@ -6,13 +6,13 @@ import dotenv from "dotenv";
 
 dotenv.config();
 
-// Initialize Gemini SDK with telemetry header
+// Initialize Gemini SDK
 const ai = process.env.GEMINI_API_KEY
   ? new GoogleGenAI({
       apiKey: process.env.GEMINI_API_KEY,
       httpOptions: {
         headers: {
-          "User-Agent": "aistudio-build",
+          "User-Agent": "parkwise-backend-client",
         },
       },
     })

@@ -1,6 +1,8 @@
 {
   "name": "ParkWise Auckland",
-  "description": "AI-Powered Smart Parking Analytics System for Intelligent Transportation Systems (ITS)",
+  "description": "Smart Parking Analytics & Policy Decision Support System",
   "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
 }
